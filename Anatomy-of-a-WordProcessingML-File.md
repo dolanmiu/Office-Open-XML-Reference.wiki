@@ -15,3 +15,10 @@ Every package must have a `[Content_Types].xml`, found at the root of the packag
 ```
 
 It's important to keep this in mind when adding new parts to the package.
+
+## Parts Specific to WordprocessingML Documents
+
+|Part|Description|
+|---|---|
+|Comments|Contains the comments in the document. There may be a comments part for the main document and one for the glossary, if there is a glossary.|
+|Document Settings|Specifies the settings for the document, including such things as whether to hide spelling and grammatical errors, track revisions, write protection, etc. There may be a document settings part for the main document and one for the glossary, if there is a glossary.|
