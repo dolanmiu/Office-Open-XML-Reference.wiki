@@ -60,9 +60,6 @@ The `<w:tbl>` element can contain a whole host of elements, mostly related to tr
 
 |Element|Description|
 |---|---|
-|tblGrid|Specifies the columns for the table. See Table Table Columns. 
-Reference: ECMA-376, 3rd Edition (June, 2011), Fundamentals and Markup Language Reference § 17.4.49.|
-|tblPr|Specifies the table-wide properties for the table. These properties can be overridden by individual table level exception, row, and cell-level properties. See Table Table properties.
-Reference: ECMA-376, 3rd Edition (June, 2011), Fundamentals and Markup Language Reference § 17.4.60.|
-|tr|Specifies a table row. See Table Table Row.
-Reference: ECMA-376, 3rd Edition (June, 2011), Fundamentals and Markup Language Reference § 17.4.79.|
+|tblGrid|Specifies the columns for the table. See Table Table Columns.<br>**Reference:** ECMA-376, 3rd Edition (June, 2011), Fundamentals and Markup Language Reference § 17.4.49.|
+|tblPr|Specifies the table-wide properties for the table. These properties can be overridden by individual table level exception, row, and cell-level properties. See Table Table properties.<br>**Reference:** ECMA-376, 3rd Edition (June, 2011), Fundamentals and Markup Language Reference § 17.4.60.|
+|tr|Specifies a table row. See Table Table Row.<br>**Reference:** ECMA-376, 3rd Edition (June, 2011), Fundamentals and Markup Language Reference § 17.4.79.|
