@@ -66,3 +66,32 @@ In this case, the reference to the footnote with `w:id="2"` is understood to be 
 |---|---|
 |Comments|Contains the comments in the document. There may be a comments part for the main document and one for the glossary, if there is a glossary.|
 |Document Settings|Specifies the settings for the document, including such things as whether to hide spelling and grammatical errors, track revisions, write protection, etc. There may be a document settings part for the main document and one for the glossary, if there is a glossary.|
+|Endnotes|	
+Contains the endnotes for a document. There may be an endnotes part for the main document and one for the glossary, if there is a glossary.|
+
+Font Table	
+Specifies information about the fonts used in the document. The application will use the information in the part to determine which fonts to use to display the document when the specified fonts are not available on the system. There may be a font table for the main document and one for the glossary, if there is a glossary.
+
+Footer	
+Contains the information for a footer. Note that each section of a document may contain a footer for the first page, odd pages, and even pages. So there may be multiple footer parts, depending upon how many sections there are in the documnet and the types of footers for the sections.
+
+Footnotes	
+Contains the footnotes for the document. There may be a footnotes part for the main document and one for the glossary, if there is a glossary.
+
+Glossary	
+This is a supplementary document storage location which may contain content that is carried with the document but is not visible from the main document contents. It is intended for storage of optional document fragments. Only one is permitted.
+
+Header	
+Contains the information for a header. Note that each section of a document may contain a header for the first page, odd pages, and even pages. So there may be multiple header parts, depending upon how many sections there are in the documnet and the types of headers for the sections.
+
+Main Document	
+Contains the body of the document.
+
+Numbering Definitions	
+Contains the definition for the structure of each numbering definition in the document. There may be a numbering definitions part for the main document and one for the glossary, if there is a glossary.
+
+Style Definitions	
+Contains the definitions for a set of styles used by the document. There may be a styles definitions part for the main document and one for the glossary, if there is a glossary.
+
+Web Settings	
+Contains the definitions for web-specific settings used by the document. These settings specify two categories: settings related to HTML documents (that is, frameset definitions) that can be used in WordprocessingML documents, and settings which affect how the document is handled when saved as HTML. There may be a web settings part for the main document and one for the glossary, if there is a glossary.
