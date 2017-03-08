@@ -67,14 +67,10 @@ In this case, the reference to the footnote with `w:id="2"` is understood to be 
 |Comments|Contains the comments in the document. There may be a comments part for the main document and one for the glossary, if there is a glossary.|
 |Document Settings|Specifies the settings for the document, including such things as whether to hide spelling and grammatical errors, track revisions, write protection, etc. There may be a document settings part for the main document and one for the glossary, if there is a glossary.|
 |Endnotes|Contains the endnotes for a document. There may be an endnotes part for the main document and one for the glossary, if there is a glossary.|
-
 |Font Table|Specifies information about the fonts used in the document. The application will use the information in the part to determine which fonts to use to display the document when the specified fonts are not available on the system. There may be a font table for the main document and one for the glossary, if there is a glossary.|
-
-|Footer|
-Contains the information for a footer. Note that each section of a document may contain a footer for the first page, odd pages, and even pages. So there may be multiple footer parts, depending upon how many sections there are in the documnet and the types of footers for the sections.|
-
-Footnotes	
-Contains the footnotes for the document. There may be a footnotes part for the main document and one for the glossary, if there is a glossary.
+|Footer|Contains the information for a footer. Note that each section of a document may contain a footer for the first page, odd pages, and even pages. So there may be multiple footer parts, depending upon how many sections there are in the documnet and the types of footers for the sections.|
+|Footnotes|
+Contains the footnotes for the document. There may be a footnotes part for the main document and one for the glossary, if there is a glossary.|
 
 Glossary	
 This is a supplementary document storage location which may contain content that is carried with the document but is not visible from the main document contents. It is intended for storage of optional document fragments. Only one is permitted.
