@@ -1,5 +1,3 @@
-# What is OOXML?
-
 Office Open XML, also known as OpenXML or OOXML, is an XML-based format for office documents, including word processing documents, spreadsheets, presentations, as well as charts, diagrams, shapes, and other graphical material. The specification was developed by Microsoft and adopted by ECMA International as [ECMA-376](http://www.ecma-international.org/publications/standards/Ecma-376.htm) in 2006. A second version was released in December, 2008, and a third version of the standard released in June, 2011. The specification has been adopted by ISO and IEC as ISO/IEC 29500.
 
 It is important to keep in mind that OOXML is not the same as Open Office XML or the [Open Document Format (ODF)](https://www.oasis-open.org/standards) that underlies the [OpenOffice.org](http://www.openoffice.org/) and other open source office software. Office Open XML and Open Office XML or ODF are in some sense competing XML standards for office documents.
