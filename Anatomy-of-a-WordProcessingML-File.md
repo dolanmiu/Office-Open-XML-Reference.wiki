@@ -16,6 +16,50 @@ Every package must have a `[Content_Types].xml`, found at the root of the packag
 
 It's important to keep this in mind when adding new parts to the package.
 
+## Relationships
+
+Every package contains a relationships part that defines the relationships between the other parts and to resources outside of the package. This separates the relationships from content and makes it easy to change relationships without changing the sources that reference targets.
+
+![Relationships](http://i.imgur.com/XFvvGI7.gif)
+
+For an OOXML package, there is always a relationships part (`.rels`) within the `_rels` folder that identifies the starting parts of the package, or the package relationships. For example, the following defines the identity of the start part for the content:
+
+```xml
+<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>.
+```
+
+There are also typically relationships within `.rels` for app.xml and core.xml.
+
+In addition to the relationships part for the package, each part that is the source of one or more relationships will have its own relationships part. Each such relationship part is found within a `_rels` sub-folder of the part and is named by appending '`.rels`' to the name of the part. Typically the main content part (`document.xml`) has its own relationships part. It will contain relationships to the other parts of the content, such as `styles.xml`, `themes.xml`, and `footer.xml`, as well as the URIs for external links.
+
+![Relationships 2](http://i.imgur.com/u0DVzrp.gif)
+
+A relationship can be either explicit or implicit. For an explicit relationship, a resource is referenced using the `Id` attribute of a `<Relationship>` element. That is, the `Id` in the source maps directly to an `Id` of a relationship item, with an explicit reference to the target.
+
+For example, a document might contain a hyperlink such as this:
+
+```xml
+<w:hyperlink r:id="rId4">
+```
+
+The `r:id="rId4"` references the following relationship within the relationships part for the document (`document.xml.rels`).
+
+```xml
+<Relationship Id="rId4" Type="http://. . ./hyperlink" Target="http://www.google.com/" TargetMode="External"/>
+```
+
+For an implicit relationship, there is no such direct reference to a `<Relationship>` `Id`. Instead, the reference is understood. For example, a document might contain a reference to a footnote as shown below.
+
+```xml
+<w:footnoteReference r:id="2">
+```
+
+In this case, the reference to the footnote with `w:id="2"` is understood to be in the Footnotes part that exists when there are footnotes. In the Footnotes part we will see the following.
+
+```xml
+<w:footnote w:id="2">
+```
+
 ## Parts Specific to WordprocessingML Documents
 
 |Part|Description|
