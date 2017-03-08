@@ -76,3 +76,16 @@ In this case, the reference to the footnote with `w:id="2"` is understood to be 
 |Numbering Definitions|Contains the definition for the structure of each numbering definition in the document. There may be a numbering definitions part for the main document and one for the glossary, if there is a glossary.|
 |Style Definitions|Contains the definitions for a set of styles used by the document. There may be a styles definitions part for the main document and one for the glossary, if there is a glossary.|
 |Web Settings|Contains the definitions for web-specific settings used by the document. These settings specify two categories: settings related to HTML documents (that is, frameset definitions) that can be used in WordprocessingML documents, and settings which affect how the document is handled when saved as HTML. There may be a web settings part for the main document and one for the glossary, if there is a glossary.|
+
+## Parts Shared by Other OOXML Documents
+
+There are a number of part types that may appear in any OOXML package. Below are some of the more relevant parts for WordprocessingML documents.
+
+|Part|Description|
+|---|---|
+|Embedded package|Contains a complete package, either internal or external to the referencing package. For example, a WordprocessingML document might contain a spreadsheet or presentation document.|
+|Extended File Properties (often found at docProps/app.xml)|Contains properties specific to an OOXML document--properties such as the template used, the number of pages and words, and the application name and version.|
+|File Properties, Core|Core file properties enable the user to discover and set common properties within a package--properties such as creator name, creation date, title. Dublin Core properties (a set of metadate terms used to describe resources) are used whenever possible.|
+|Font|Contains a font embedded directly into the document. Fonts can be stored as either bitmapped font in which each glyph is stored as a raster image, or in a format conforming to ISO/IEC 14496-22:2007.|
+|Image|Documents often contain images. An image can be stored in a package as a zip item. The item must be identified by an image part relationship and the appropriate content type.|
+|Theme|DrawingML is a shared language across the OOXML document types. It includes a theme part that is included in WordprocessingML documents when the document uses a theme. The theme part contains information about a document's theme, that is, such information as the color scheme, font and format schemes.|
