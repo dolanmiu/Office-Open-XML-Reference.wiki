@@ -88,7 +88,7 @@ The first cell with contents "AAA" spans the first two logical columns, so the w
 
 The `<w:gridSpan>` indicates a cell horizontally spanning multiple logical cells (as defined by the `<w:tblGrid>`, much like the HTML colspan attribute placed on a cell. Cells can also span vertically using the `<w:vMerge>` element/property in a `<w:tcPr>` element.
 
-[Cell Spanning](http://i.imgur.com/3uZND67.gif)
+![Cell Spanning](http://i.imgur.com/3uZND67.gif)
 
 The last two rows are shown below.
 
