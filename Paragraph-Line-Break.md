@@ -1,4 +1,4 @@
-A line break is specified with the <w:br> element. It specifies a break which overrides the normal line breaking. (Normal line breaking occurs after a breaking space or optional hyphen character.)
+A line break is specified with the `<w:br>` element. It specifies a break which overrides the normal line breaking. (Normal line breaking occurs after a breaking space or optional hyphen character.)
 
 ```xml
 <w:r>
