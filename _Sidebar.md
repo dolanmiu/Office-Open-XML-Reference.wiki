@@ -1,4 +1,3 @@
-- DrawingML
-	- [Overview](https://github.com/dolanmiu/Office-Open-XML-Reference/wiki/DrawingML-Overview)
-	- Picture
-		- [Overview](https://github.com/dolanmiu/Office-Open-XML-Reference/wiki/Pictures-Overview)
+- [DrawingML](https://github.com/dolanmiu/Office-Open-XML-Reference/wiki/DrawingML-Overview)
+	- [Picture](https://github.com/dolanmiu/Office-Open-XML-Reference/wiki/Pictures-Overview)
+		- [Properties](https://github.com/dolanmiu/Office-Open-XML-Reference/wiki/Pictures-Image-Properties)
